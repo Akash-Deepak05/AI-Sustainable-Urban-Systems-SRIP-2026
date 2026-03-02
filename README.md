@@ -36,8 +36,8 @@ The pipeline includes:
 
 | Metric | Value |
 |--------|--------|
-| Accuracy | XX% |
-| F1-score | XX |
+| Accuracy | 93.07548346849657% |
+| F1-score | 0.9296121062534382 |
 
 Confusion Matrix:
 
